@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mind Of Body — тренажёрный зал на Наурызбай батыра · демо-макет ESPADA</title>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c0e;--bg2:#121417;--card:#16191d;--line:#252a30;--lime:#C6FF3D;--ink:#f2f4f0;--mute:#9aa29a;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.demo{background:var(--lime);color:#0b0c0e;font-size:13px;text-align:center;padding:8px 14px;font-weight:700}.demo a{font-weight:800}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.u{font-family:Unbounded,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1}
+header{position:sticky;top:0;z-index:20;background:rgba(11,12,14,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}.logo i{width:12px;height:12px;border-radius:3px;background:var(--lime);transform:rotate(45deg)}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:800 15px Manrope;border-radius:999px;padding:15px 26px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}.btn-lime{background:var(--lime);color:#0b0c0e}.btn-lime:hover{box-shadow:0 0 0 6px rgba(198,255,61,.18)}
+.btn-line{border:1.5px solid var(--line);color:var(--ink);background:transparent}.btn-sm{padding:10px 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:56px 0 40px}
+.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--lime)}
+h1{font-size:clamp(44px,6.6vw,92px);margin:20px 0 18px}h1 em{font-style:normal;color:var(--lime)}
+.lead{font-size:18px;color:var(--mute);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 0}
+.hero-ph{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5}
+.hero-ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:center;background:rgba(11,12,14,.75);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.open b{font:800 26px Unbounded;color:var(--lime)}.open small{color:var(--mute);font-size:12px;display:block}
+.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;margin-top:30px}
+.marquee div{display:inline-block;animation:m 28s linear infinite;font:700 22px Unbounded;color:#3c434b}
+.marquee span{color:var(--lime);margin:0 18px}@keyframes m{to{transform:translateX(-50%)}}
+section{padding:80px 0}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--lime);font-weight:800}
+h2{font-size:clamp(34px,4.6vw,60px);margin:12px 0 14px}.sub{color:var(--mute);max-width:560px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.fact .ic{font-size:28px}.fact b{display:block;font:700 18px Unbounded;margin:12px 0 6px}.fact p{font-size:14px;color:var(--mute)}
+.zones{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin-top:30px}
+.zone{position:relative;border-radius:var(--r);overflow:hidden;min-height:340px}
+.zone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.zone:hover img{transform:scale(1.05)}
+.zone:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.85))}
+.zone div{position:absolute;left:20px;bottom:18px;right:20px;z-index:2}.zone b{font:700 22px Unbounded}.zone p{font-size:14px;color:#cfd5cc}
+.toggle{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px;margin-top:22px}
+.toggle button{border:0;background:transparent;color:var(--mute);font:800 14px Manrope;padding:10px 18px;border-radius:999px;cursor:pointer}
+.toggle button.on{background:var(--lime);color:#0b0c0e}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.plan.best{border-color:var(--lime);background:linear-gradient(160deg,#1c2410,#16191d 60%)}
+.plan .nm{font:700 18px Unbounded}.plan .pr{font:800 40px Unbounded;color:var(--lime)}.plan .pr small{font:600 14px Manrope;color:var(--mute)}
+.plan ul{list-style:none;display:grid;gap:8px;font-size:14px;color:#cdd3ca;flex:1}.plan li:before{content:"✓ ";color:var(--lime);font-weight:800}
+.ribbon{align-self:flex-start;background:var(--lime);color:#0b0c0e;font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px}
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:var(--lime);color:#0b0c0e;border-radius:32px;padding:44px;align-items:center}
+.trial h2{color:#0b0c0e}.trial .sub{color:#2b3317}
+.form{display:grid;gap:12px}.form input,.form select{border:0;border-radius:14px;padding:15px 16px;font:600 15px Manrope;background:#fff;color:#0b0c0e}
+.form .btn{background:#0b0c0e;color:var(--lime)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}.rev .s{color:var(--lime);letter-spacing:2px}
+.rev q{display:block;margin:12px 0;font-size:16px;quotes:"«" "»"}.rev small{color:var(--mute)}
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+.visit .info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:14px}
+.visit iframe{width:100%;min-height:340px;height:100%;border:0;border-radius:var(--r);filter:invert(.92) hue-rotate(180deg) saturate(.5)}
+footer{padding:34px 0 110px;text-align:center;font-size:13px;color:var(--mute)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:800;text-decoration:none}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.hero,.trial,.visit{grid-template-columns:1fr}.hero{padding-top:28px}.hero-ph{aspect-ratio:4/3.4}
+ .facts{grid-template-columns:1fr 1fr}.zones,.plans,.reviews{grid-template-columns:1fr}.zone{min-height:240px}.trial{padding:28px 20px}section{padding:56px 0}}
+@media(max-width:520px){.nav .btn{display:none}.fact{padding:18px}.fact b{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-макет сайта от веб-студии ESPADA для Mind Of Body. Цены условные — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
+<header><div class="wrap nav">
+  <a class="logo u" href="#"><i></i>MIND OF BODY</a>
+  <nav class="links"><a href="#why">Почему мы</a><a href="#zones">Зал</a><a href="#plans">Абонементы</a><a href="#trial">Пробная</a><a href="#visit">Адрес</a></nav>
+  <a class="btn btn-lime btn-sm" href="#trial">Пробная тренировка</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="rv">
+    <span class="tag">★ 4.8 · 226 отзывов на Google Картах</span>
+    <h1 class="u">Чистый зал.<br>Новое железо.<br><em>С 6:00.</em></h1>
+    <p class="lead">Тренажёрный зал на Наурызбай батыра, 10А. Просторно, светло, без запаха пота и очередей к тренажёрам — и без переплаты за «премиум».</p>
+    <div class="cta"><a class="btn btn-lime" href="#trial">Записаться на пробную</a><a class="btn btn-line" href="#plans">Цены</a></div>
+  </div>
+  <div class="hero-ph rv"><img src="img/hero.jpg" alt="Тренажёрный зал"><div class="open"><div><small>Открываемся</small><b>06:00</b></div><div style="text-align:right"><small>Кофе и коктейли</small><b>на ресепшене</b></div></div></div>
+</div>
+<div class="marquee"><div>ЧИСТО <span>◆</span> ПРОСТОРНО <span>◆</span> НОВЫЕ ТРЕНАЖЁРЫ <span>◆</span> С 6 УТРА <span>◆</span> ДУШЕВЫЕ <span>◆</span> КАРДИОЗОНА <span>◆</span> ЧИСТО <span>◆</span> ПРОСТОРНО <span>◆</span> НОВЫЕ ТРЕНАЖЁРЫ <span>◆</span> С 6 УТРА <span>◆</span> ДУШЕВЫЕ <span>◆</span> КАРДИОЗОНА <span>◆</span></div></div>
+
+<section id="why"><div class="wrap">
+  <div class="rv"><div class="kicker">Почему мы</div><h2 class="u">То, за что нас хвалят</h2><p class="sub">Это не рекламные обещания — это то, что клиенты пишут в отзывах.</p></div>
+  <div class="facts">
+    <div class="fact rv"><div class="ic">✨</div><b>Чистота</b><p>Чистые душевые и раздевалки, диспенсеры в каждом зале, в зале не душно.</p></div>
+    <div class="fact rv"><div class="ic">🏋️</div><b>Новое оборудование</b><p>Тренажёры на все группы мышц — свободное место есть даже в час пик.</p></div>
+    <div class="fact rv"><div class="ic">⏰</div><b>С 6 утра</b><p>Открываемся вовремя — успеете потренироваться до работы.</p></div>
+    <div class="fact rv"><div class="ic">☕</div><b>Ресепшен-бар</b><p>Кофе, чай, батончики, фрукты и спортивные коктейли.</p></div>
+  </div>
+</div></section>
+
+<section id="zones" style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="kicker">Зал</div><h2 class="u">Всё для тренировки</h2></div>
+  <div class="zones">
+    <div class="zone rv"><img src="img/weights.jpg" alt="Свободные веса"><div><b>Свободные веса</b><p>Гантели, штанги, стойки и скамьи</p></div></div>
+    <div class="zone rv"><img src="img/cardio.jpg" alt="Кардиозона"><div><b>Кардиозона</b><p>Много беговых дорожек</p></div></div>
+    <div class="zone rv"><img src="img/functional.jpg" alt="Функциональная зона"><div><b>Функционал</b><p>Свободное пространство для тренинга</p></div></div>
+  </div>
+</div></section>
+
+<section id="plans" style="background:var(--bg2)"><div class="wrap">
+  <div class="rv"><div class="kicker">Абонементы</div><h2 class="u">Без «заоблачных» цен</h2><p class="sub">Гибкая система скидок: чем дольше абонемент, тем дешевле месяц.</p></div>
+  <div class="toggle rv" id="tog"><button class="on" data-k="0">1 месяц</button><button data-k="1">3 месяца</button><button data-k="2">12 месяцев</button></div>
+  <div class="plans" id="plans-list"></div>
+</div></section>
+
+<section id="trial"><div class="wrap">
+  <div class="trial rv">
+    <div><div class="kicker" style="color:#2b3317">Пробное занятие</div><h2 class="u">Первая тренировка — с тренером</h2><p class="sub">Покажем зал, подберём программу и нагрузку. Оставьте заявку — администратор ответит в WhatsApp.</p></div>
+    <div class="form">
+      <input id="nm" placeholder="Ваше имя">
+      <select id="goal"><option>Цель: похудеть</option><option>Цель: набрать массу</option><option>Цель: быть в форме</option><option>Цель: восстановиться после перерыва</option></select>
+      <select id="when"><option>Удобно: утром (6:00–10:00)</option><option>Удобно: днём</option><option>Удобно: вечером</option></select>
+      <a class="btn" id="go">Записаться на пробную</a>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="kicker">Отзывы с Google Карт</div><h2 class="u">4.8 из 5</h2></div>
+  <div class="reviews">
+    <div class="rev rv"><div class="s">★★★★★</div><q>Занимался, наверное, в 5 разных залах. Но этот просто на все 10 баллов.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="s">★★★★★</div><q>Чисто, стильно, светло. Современные тренажёры, красивые раздевалки и хорошие душевые.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="s">★★★★★</div><q>Самое удобное время работы — с 6 утра, открывают вовремя, без опозданий.</q><small>Отзыв на Google Картах</small></div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit">
+  <div class="info rv">
+    <div class="kicker">Адрес</div><h2 class="u" style="font-size:34px">Наурызбай батыра, 10А</h2>
+    <p class="sub">Алматы. Открываемся в 6:00.</p><p><b>+7 777 200 02 72</b></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-lime" href="#trial">Пробная тренировка</a><a class="btn btn-line" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Mind+Of+Body+Наурызбай+батыра+10А+Алматы">Маршрут</a></div>
+  </div>
+  <iframe class="rv" loading="lazy" title="Карта" src="https://www.google.com/maps?q=%D0%9D%D0%B0%D1%83%D1%80%D1%8B%D0%B7%D0%B1%D0%B0%D0%B9%20%D0%B1%D0%B0%D1%82%D1%8B%D1%80%D0%B0%2010%D0%90%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer>© Mind Of Body · Алматы<br>Демо-макет: веб-студия <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a> · фото Unsplash · цены условные</footer>
+<a class="fab" id="fab">💬 WhatsApp</a>
+
+<script>
+const WA='77772000272',wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,fmt=n=>n.toLocaleString('ru-RU')+' ₸';
+fab.href=wa('Здравствуйте! Хочу узнать про абонементы');fab.target='_blank';
+const P=[{n:'Дневной',d:'до 16:00',m:[14000,12000,9500],f:['Тренажёрный зал','Кардиозона','Душевые и раздевалки']},
+ {n:'Безлимит',d:'с 6:00 до закрытия',m:[18000,15500,12500],f:['Всё из «Дневного»','Любое время','Заморозка абонемента','Вводная тренировка'],best:1},
+ {n:'С тренером',d:'8 персональных',m:[55000,50000,45000],f:['Безлимит в зал','8 тренировок с тренером','Программа и питание']}];
+const L=['за месяц','за месяц при оплате 3 мес.','за месяц при оплате года'];
+function draw(k){document.getElementById('plans-list').innerHTML=P.map(p=>`<div class="plan ${p.best?'best':''}">
+ ${p.best?'<span class="ribbon">Выбирают чаще</span>':''}<div class="nm">${p.n}</div><small style="color:var(--mute)">${p.d}</small>
+ <div class="pr">${fmt(p.m[k])}<br><small>${L[k]}</small></div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <a class="btn ${p.best?'btn-lime':'btn-line'}" target="_blank" href="${wa(`Здравствуйте! Хочу абонемент «${p.n}» (${['1 месяц','3 месяца','12 месяцев'][k]}).`)}">Выбрать</a></div>`).join('')}
+draw(0);
+tog.onclick=e=>{const b=e.target.closest('button');if(!b)return;tog.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));draw(+b.dataset.k)};
+function upd(){go.href=wa(`Здравствуйте! Хочу на пробную тренировку.${nm.value?' Меня зовут '+nm.value+'.':''} ${goal.value}. ${when.value}.`);go.target='_blank'}
+[nm,goal,when].forEach(el=>el.addEventListener('input',upd));upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
